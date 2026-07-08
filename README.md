@@ -86,4 +86,4 @@ No manual validation code is required inside `JwtService`.
 ## Technology
 
 - C#
-- .NET Core Console Application
+- ASP.NET Core 8 Web API
